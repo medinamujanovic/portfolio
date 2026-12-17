@@ -263,7 +263,7 @@ caption {
 
 th,
 td {
-  padding: 0.4rem;
+  padding: 0.5rem;
   text-align: left;
   border: 1px solid var(--boja-okvir);
   overflow-wrap: anywhere;
