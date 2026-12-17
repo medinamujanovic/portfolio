@@ -260,10 +260,10 @@ caption {
   font-weight: bold;
   text-align: left;
 }
+
 th,
 td {
-  padding: 0.4rem;
-  font-size: 0.9rem;
+  padding: 0.5rem;
   text-align: left;
   border: 1px solid var(--boja-okvir);
 }
