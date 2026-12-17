@@ -1,0 +1,380 @@
+
+* {
+  box-sizing: border-box;
+}
+
+/*varijable za moj root */
+:root {
+  --boja-pozadina: #fdf6f0;
+  --boja-tekst: #2b2b2b;
+  --boja-akcent: #b5446e;
+  --boja-akcent-tamna: #7d2a4a;
+  --boja-povrsina: #ffffff;
+  --boja-okvir: #e3d5cc;
+  --boja-na-akcentu: #ffffff;
+  --boja-nijansa: #f6e4ec; 
+}
+
+/*tipografija i okvir stranice*/
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--boja-tekst);
+  background: var(--boja-pozadina);
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+}
+
+h1 { font-size: 2rem; }
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.25rem; }
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* linkovi */
+a:hover,
+a:focus {
+  color: var(--boja-akcent-tamna);
+  outline: 3px solid var(--boja-akcent);
+}
+
+.preskoci {
+  position: absolute;
+  transform: translateY(-100%);
+  padding: 0.75rem 1rem;
+  background: var(--boja-akcent);
+  color: var(--boja-na-akcentu);
+}
+
+.preskoci:focus {
+  transform: translateY(0);
+  color: var(--boja-na-akcentu);
+}
+::selection {
+  background: var(--boja-akcent);
+  color: var(--boja-na-akcentu);
+}
+
+/* zag i nav */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  padding: 0.5rem 1rem;
+  background: var(--boja-povrsina);
+  border-bottom: 2px solid var(--boja-okvir);
+}
+
+.logo {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 1rem;
+  color: var(--boja-tekst);
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus {
+  background: var(--boja-akcent);
+  color: var(--boja-na-akcentu);
+}
+
+nav a[aria-current="page"] {
+  border-bottom: 3px solid var(--boja-akcent);
+}
+
+/* gl i boc kol*/
+main {
+  width: 100%;
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+.portret {
+  display: block;
+  width: 100%;
+  max-width: 12rem;
+  height: auto;
+  margin: 0 0 1rem 0;
+  border: 3px solid var(--boja-akcent);
+}
+main.sa-bocnom {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+}
+
+main.sa-bocnom > h1 {
+  grid-column: 1 / -1;
+}
+
+main.sa-bocnom > section {
+  grid-column: 1;
+}
+
+main.sa-bocnom > aside {
+  grid-column: 2;
+  grid-row: 2 / span 3;
+  align-self: start;
+  padding: 1rem;
+  background: var(--boja-povrsina);
+  border: 2px solid var(--boja-okvir);
+}
+
+main p:first-of-type {
+  margin-top: 0;
+}
+
+/* list i dt */
+main ul,
+main ol {
+  margin: 0.75rem 0;
+  padding-left: 1.5rem;
+}
+
+main ul {
+  list-style-type: "– ";
+}
+
+main li {
+  margin-bottom: 0.4rem;
+  padding-left: 0.25rem;
+}
+
+main li::marker {
+  color: var(--boja-akcent);
+  font-weight: bold;
+}
+
+main li:last-child {
+  margin-bottom: 0;
+}
+
+main h2 {
+  padding-left: 0.75rem;
+  border-left: 5px solid var(--boja-akcent);
+}
+
+.uvod::first-letter {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--boja-akcent);
+}
+
+aside li {
+  padding: 0.25rem 0.25rem 0.25rem 0.5rem;
+}
+
+aside li:nth-child(odd) {
+  background: var(--boja-nijansa);
+}
+
+/* galerija */
+.galerija {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+}
+
+.kartica {
+  padding: 1rem;
+  background: var(--boja-povrsina);
+  border: 2px solid var(--boja-okvir);
+}
+
+.kartica img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.kartica h3 {
+  margin: 0.75rem 0 0.25rem;
+}
+
+.kartica p {
+  margin: 0;
+}
+.kartica.istaknuta {
+  border-color: var(--boja-akcent);
+}
+
+.kartica:nth-child(even) {
+  background: var(--boja-pozadina);
+}
+
+
+.kartica:hover {
+  border-color: var(--boja-akcent);
+}
+
+/*blogic */
+.objava {
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background: var(--boja-povrsina);
+  border-left: 4px solid var(--boja-akcent);
+}
+
+blockquote {
+  margin: 1rem 0;
+  padding: 0.5rem 1rem;
+  font-style: italic;
+  border-left: 4px solid var(--boja-okvir);
+}
+
+/* tbl i vl */
+.tabela-omot {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+caption {
+  padding: 0.5rem 0;
+  font-weight: bold;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 0.5rem;
+  text-align: left;
+  border: 1px solid var(--boja-okvir);
+}
+
+thead th {
+  background: var(--boja-akcent);
+  color: var(--boja-na-akcentu);
+}
+
+.vremenska-linija {
+  padding-left: 1.5rem;
+  border-left: 3px solid var(--boja-akcent);
+  list-style: none;
+}
+
+.vremenska-linija li {
+  margin-bottom: 0.75rem;
+}
+
+/* forma */
+fieldset {
+  margin: 0 0 1rem;
+  padding: 1rem;
+  border: 2px solid var(--boja-okvir);
+}
+
+legend {
+  padding: 0 0.5rem;
+  font-weight: bold;
+}
+
+label {
+  display: block;
+  margin-top: 0.75rem;
+}
+
+input[type="radio"] + label,
+input[type="checkbox"] + label {
+  display: inline;
+  margin-top: 0;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.5rem;
+  font: inherit;
+  color: var(--boja-tekst);
+  background: var(--boja-povrsina);
+  border: 2px solid var(--boja-okvir);
+}
+
+input:hover,
+select:hover,
+textarea:hover {
+  border-color: var(--boja-akcent);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--boja-akcent);
+  outline: 3px solid var(--boja-akcent);
+}
+
+button {
+  min-height: 44px;
+  padding: 0 1.5rem;
+  font: inherit;
+  color: var(--boja-na-akcentu);
+  background: var(--boja-akcent);
+  border: 2px solid var(--boja-akcent);
+  cursor: pointer;
+}
+
+button:hover,
+button:focus {
+  background: var(--boja-akcent-tamna);
+  border-color: var(--boja-akcent-tamna);
+  outline: 3px solid var(--boja-akcent);
+}
+
+iframe {
+  width: 100%;
+  height: 20rem;
+  border: 0;
+}
+
+/* footer moj */
+footer {
+  padding: 1rem;
+  text-align: center;
+  background: var(--boja-povrsina);
+  border-top: 2px solid var(--boja-okvir);
+}
+
+footer p {
+  margin: 0.25rem 0;
+}
+
+/* telefon*/
+@media (max-width: 40rem) {
+  main.sa-bocnom {
+    grid-template-columns: 1fr;
+  }
+
+  main.sa-bocnom > aside {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}

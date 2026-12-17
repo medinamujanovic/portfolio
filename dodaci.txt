@@ -1,0 +1,5 @@
+1. Link "Preskoči na sadržaj": pojavi se na svakoj stranici kad se pritisne Tab.
+2. Link "Nazad na vrh" u podnožju svake stranice.
+3. Boja označenog teksta u boji moje stranice.
+4. Okvir "Trenutno" u bočnoj koloni na početnoj stranici.
+5. Stranica Projekti s kratkim opisima mojih radova iz programiranja.

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head >
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt  |   Medina Mujanović </title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+
+<body>
+<a class="preskoci" href="#sadrzaj">Preskoči na sadržaj</a>
+<header id="vrh">
+  <p class="logo" >Medina Mujanović</p>
+  <nav>
+    <a href="index.html" aria-current="page">Početna</a>
+    <a href="radovi.html">Radovi</a>
+    <a href="blog.html">Blog</a>
+    <a href="vjestine.html">Vještine</a>
+    <a href="projekt.html">Projekti</a>
+    <a href="kontakt.html">Kontakt</a>
+
+
+  </nav>
+</header>
+
+<main id="sadrzaj">
+  <h1>Kontakt</h1>
+<section>
+  <h2>Pošalji poruku</h2>
+  <form method="get">
+    <fieldset>
+      <legend>Tvoji podaci</legend>
+      <label for="ime">Ime i prezime</label>
+      <input type="text" id="ime" name="ime" required>
+
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="tema">Tema poruke</label>
+      <select id="tema" name="tema">
+        <option value="saradnja">Saradnja</option>
+        <option value="praksa">Praksa</option>
+        <option value="ostalo">Ostalo</option>
+      </select>
+    </fieldset>
+
+    <fieldset>
+      <legend>Poruka</legend>
+      <label for="poruka">Tvoja poruka</label>
+      <textarea id="poruka" name="poruka" rows="5"></textarea>
+
+      <fieldset>
+        <legend>Kako želiš odgovor?</legend>
+        <input type="radio" id="o-mail" name="odgovor" value="mail" checked>
+        <label for="o-mail">E-poštom</label>
+        <input type="radio" id="o-ne" name="odgovor" value="ne">
+        <label for="o-ne">Ne treba odgovor</label>
+      </fieldset>
+
+      <input type="checkbox" id="kopija" name="kopija">
+      <label for="kopija">Pošalji mi kopiju poruke</label>
+    </fieldset>
+
+    <button type="submit">Pošalji</button>
+  </form>
+</section>
+
+<section>
+  <h2>Gdje studiram</h2>
+  <iframe title="Mapa: Prirodno-matematički fakultet u Sarajevu"
+          src="https://www.openstreetmap.org/export/embed?bbox=18.392934501171116%2C43.853654945977816%2C18.395445048809055%2C43.85490827654693&amp;layer=mapnik&amp;marker=43.85428161455502%2C18.394189774990082"
+          loading="lazy"></iframe>
+  <p><a href="https://www.openstreetmap.org/?mlat=43.854282&amp;mlon=18.394190#map=19/43.854282/18.394190">Prikaži veću kartu</a></p>
+</section>
+</main>
+
+<footer>
+  <p>& copy; 2026 Medina Mujanović</p>
+  <p><a href="index.html">Početna</a> | <a href="kontakt.html">Kontakt</a></p>
+  <p><a href="#vrh">Nazad na vrh</a></p>
+</footer>
