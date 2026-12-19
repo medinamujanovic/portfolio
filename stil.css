@@ -273,15 +273,6 @@ thead th {
   color: var(--boja-na-akcentu);
 }
 
-.vremenska-linija {
-  padding-left: 1.5rem;
-  border-left: 3px solid var(--boja-akcent);
-  list-style: none;
-}
-
-.vremenska-linija li {
-  margin-bottom: 0.75rem;
-}
 
 /* forma */
 fieldset {
